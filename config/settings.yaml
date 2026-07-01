@@ -1,0 +1,5 @@
+model_id: claude-sonnet-4-20250514
+embedding_model: all-MiniLM-L6-v2
+top_k: 4
+index_dir: .index
+runbooks_dir: runbooks
